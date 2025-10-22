@@ -15,14 +15,13 @@ We’re pioneering a new discipline that evolves from traditional SEO — known 
 
 RankWit empowers businesses to **understand, monitor, and improve** how AI systems perceive and reference their content.
 
-We help your brand become *visible*, *trusted*, and *cited* across the major generative platforms —  
-from ChatGPT and Gemini to Claude, Perplexity, and beyond.
+We help your brand become *visible*, *trusted*, and *cited* across the major generative platforms from ChatGPT and Gemini to Claude, Perplexity, and beyond.
 
 ---
 
 ## 🧠 Our Mission
 
-> To make AI find and quote your brand — reliably, ethically, and effectively.
+> To make AI find and quote your brand. Reliably, ethically, and effectively.
 
 RankWit bridges the gap between SEO and the new frontier of AI-driven discovery, ensuring your expertise is recognized not only by search engines, but by **language models themselves**.
 
@@ -57,8 +56,7 @@ Explore our research and tools to stay ahead in the world of AI-driven visibilit
 
 ## 💡 Our Vision
 
-We believe the next digital revolution will not be about *ranking on search engines* —  
-but about being **recognized by intelligent systems**.  
+We believe the next digital revolution will not be about *ranking on search engines*, but about being **recognized by intelligent systems**.  
 RankWit is here to help brands thrive in that world.
 
 ---
